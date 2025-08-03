@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>User Profile</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <h1>User Profile</h1>
+
+  <section id="profile-section">
+    <h2>Update Profile</h2>
+    <form id="update-profile-form" enctype="multipart/form-data">
+      <input type="text" id="profile-username" placeholder="Username" required>
+      <input type="email" id="profile-email" placeholder="Email">
+      <textarea id="profile-bio" placeholder="Bio"></textarea>
+      <input type="file" id="profile-picture">
+      <button type="submit">Update Profile</button>
+    </form>
+
+    <h2>View Profile</h2>
+    <form id="view-profile-form">
+      <input type="text" id="view-username" placeholder="Enter Username" required>
+      <button type="submit">View Profile</button>
+    </form>
+
+    <div id="profile-display"></div>
+  </section>
+
+  <script src="profile.js"></script>
+</body>
+</html>

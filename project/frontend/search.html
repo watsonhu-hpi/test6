@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Search</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <h1>Search</h1>
+
+  <section id="search-section">
+    <h2>Search Items</h2>
+    <form id="search-items-form">
+      <input type="text" id="search-items-query" placeholder="Search items..." required>
+      <button type="submit">Search</button>
+    </form>
+    <div id="items-results"></div>
+
+    <h2>Search Comments</h2>
+    <form id="search-comments-form">
+      <input type="text" id="search-comments-query" placeholder="Search comments..." required>
+      <button type="submit">Search</button>
+    </form>
+    <div id="comments-results"></div>
+
+    <h2>Search Files</h2>
+    <form id="search-files-form">
+      <input type="text" id="search-files-query" placeholder="Search files..." required>
+      <button type="submit">Search</button>
+    </form>
+    <div id="files-results"></div>
+  </section>
+
+  <script src="search.js"></script>
+</body>
+</html>

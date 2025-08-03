@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Notifications</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <h1>Notifications</h1>
+
+  <section id="notifications-section">
+    <h2>View Notifications</h2>
+    <form id="view-notifications-form">
+      <input type="text" id="notifications-username" placeholder="Enter Username" required>
+      <button type="submit">View Notifications</button>
+    </form>
+    <div id="notifications-display"></div>
+
+    <h2>Add Notification</h2>
+    <form id="add-notification-form">
+      <input type="text" id="notification-username" placeholder="Username" required>
+      <textarea id="notification-message" placeholder="Notification Message" required></textarea>
+      <button type="submit">Add Notification</button>
+    </form>
+  </section>
+
+  <script src="notifications.js"></script>
+</body>
+</html>
